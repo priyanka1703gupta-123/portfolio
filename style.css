@@ -1,0 +1,38 @@
+nav {
+    background-color :#d6bac6 ;
+    text-align : center;
+    padding : 0px;
+    margin : 12px;
+    gap : 70px;
+    word-spacing : 100px;
+}
+.heading{
+    text-align: center;
+    font-style:oblique;
+    background-color: rgba(12, 75, 221, 0.453);
+    padding:10px;
+    line-height:7px;
+}
+
+body{
+    background-color:#89937c ;
+    color: white;
+}
+.about{
+    background-color:rgb(56, 101, 101);
+}
+
+.image{
+    float:right;
+    
+    width:100px;
+
+}
+.work {
+    background-color:rgb(56, 101, 101);
+}
+
+
+
+
+
